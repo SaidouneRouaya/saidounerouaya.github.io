@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Rouaya SAIDOUNE</title>
+<meta name="description" content="Senior DBA Oracle et multi-SGBD, consultante et formatrice : formations Oracle 19c, RAC, ASM, Data Guard, APEX et WebLogic, en français et en anglais.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rouaya SAIDOUNE · Senior DBA et formatrice Oracle">
+<meta property="og:description" content="Catalogue de formations Oracle, expertise, projets et parcours (FR / EN).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eeef);--mute:light-dark(#555b63,#9fb0b3);
+--teal:light-dark(#0b5d63,#4fb3ba);--tealbg:light-dark(#0b5d63,#0f3336);--onteal:#f2f7f7;
+--rule:light-dark(#dfe3e6,#243236);--soft:light-dark(#eef5f5,#132124);--acc:light-dark(#c2410c,#fb923c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .in{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+nav b{font-family:"Libre Caslon Text",serif;font-weight:700;font-size:18px;margin-right:auto}
+nav a,nav b{flex:none}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}
+nav a:hover{color:var(--teal)}
+.lang{flex:none;display:flex;border:1px solid var(--teal);border-radius:6px;overflow:hidden}
+.lang button{font:600 14px Inter,system-ui,sans-serif;min-width:44px;min-height:40px;border:0;background:transparent;color:var(--teal);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--tealbg);color:var(--onteal)}
+.lang button:focus-visible{outline-offset:-4px}
+.hero{background:var(--tealbg);color:var(--onteal)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{font-size:18px;color:#d3e6e7}
+.role{font-size:19px;margin:14px 0 18px;color:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;padding:0;list-style:none}
+.tags li{border:1px solid #6fa6aa;border-radius:999px;padding:4px 12px;font-size:14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;background:#fff;color:#0b5d63;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+.btn.g{background:transparent;color:#fff;border:1px solid #9cc7ca}
+.hero svg{width:100%;height:auto;display:block}
+.hero svg[hidden]{display:none}
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-bottom:1px solid var(--rule)}
+.figs div{padding:22px max(2vw,12px);border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:6px}
+.figs b{display:block;font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(22px,2.1vw,30px);color:var(--teal);line-height:1.15;margin-bottom:4px}
+.figs div:last-child{border-right:0}
+.figs strong{display:block;font-size:15px;font-weight:600;color:var(--ink);line-height:1.3}
+.figs span{display:block;font-size:14px;color:var(--mute);line-height:1.4}
+.lead{font-size:18px;color:var(--mute);margin-bottom:28px}
+.cat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.course{border:1px solid var(--rule);border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.course .k{font-size:14px;color:var(--teal);font-weight:600}
+.course ul{margin:4px 0 0;padding-left:18px;color:var(--mute)}
+.course li{margin-bottom:4px}
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:24px;counter-reset:s}
+.steps div{padding:0 20px 0 0;border-top:3px solid var(--teal);padding-top:16px;margin-right:16px}
+.steps h3{font-size:19px;margin-bottom:6px}
+.steps p{font-size:15px;color:var(--mute)}
+.course .g{margin:0}
+.course dl{margin:4px 0 6px;display:grid;grid-template-columns:92px minmax(0,1fr);gap:6px 12px;font-size:14px}
+.course dt{color:var(--mute)}.course dd{margin:0}
+.course details{margin-top:auto;border-top:1px solid var(--rule)}
+.course summary{min-height:44px;display:flex;align-items:center;gap:10px;cursor:pointer;color:var(--teal);font-weight:600;list-style:none}
+.course summary::-webkit-details-marker{display:none}
+.course summary::before{content:"+";font-size:20px;width:14px}
+.course details[open] summary::before{content:"–"}
+.course summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.course ol{margin:0 0 8px;padding-left:28px;font-size:15px}
+.course ol li{margin-bottom:8px}.course ol span{display:block;color:var(--mute);font-size:14px}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.skills{display:grid;gap:18px}
+.skill h3{font-size:18px;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--soft);border-radius:4px;padding:3px 10px;font-size:14px}
+.proj{list-style:none;padding:0;margin:0}
+.proj li{padding:12px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px}
+.proj li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--acc);margin-top:8px}
+.tl{position:relative;margin-top:20px;padding-left:28px;border-left:2px solid var(--teal)}
+.job{position:relative;margin-bottom:30px}
+.job::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.job.now::before{background:var(--teal)}
+.job .d{font-size:14px;color:var(--mute);margin:4px 0 8px}
+.job p{color:var(--mute);font-size:15px}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.cert{border-top:1px solid var(--rule);padding-top:12px}
+.cert b{display:block;font-weight:600}
+.cert span{font-size:14px;color:var(--mute)}
+footer{background:var(--tealbg);color:var(--onteal)}
+footer h2{color:#fff}
+footer p{color:#d3e6e7}
+.langs{display:flex;flex-wrap:wrap;gap:24px;margin:18px 0 26px}
+.langs div b{display:block;font-size:18px;color:#fff}
+.langs div span{font-size:14px;color:#b7d4d6}
+.small{font-size:13px;color:#9cc7ca;margin-top:26px}
+@media(max-width:900px){.hero .in,.two{grid-template-columns:minmax(0,1fr)}.cat{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){nav b{order:-2;margin-right:0}.lang{order:-1;margin-right:auto}}
+@media(max-width:560px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2n){border-right:0}.figs div:last-child{grid-column:1/-1}.figs div{border-bottom:1px solid var(--rule)}.steps,.certs{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+<b>R. SAIDOUNE</b>
+<a href="#formations" data-en="Courses">Formations</a>
+<a href="#expertise">Expertise</a>
+<a href="#parcours" data-en="Experience">Parcours</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+<div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="true">FR</button><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div>
+</div></nav>
+
+<header class="hero band"><div class="in">
+<div>
+<h1>Rouaya SAIDOUNE</h1>
+<div class="role" data-en="Senior Oracle &amp;amp; multi-DBMS DBA · Oracle Trainer">Senior DBA Oracle &amp; multi-SGBD · Formatrice Oracle</div>
+<p data-en="Six years in charge of the production databases behind a critical banking system at Natixis Algérie: day-to-day availability, performance and security, and leadership of the most sensitive projects, from the repatriation of Core Banking to online migrations and disaster recovery.">Six ans de responsabilité sur les bases de production d’un système bancaire critique chez Natixis Algérie : disponibilité, performance et sécurité au quotidien, et conduite des chantiers les plus sensibles, du rapatriement du Core Banking aux migrations à chaud et au PRA.</p>
+<p data-en="Today I provide expertise and training on Oracle 19c and WebLogic, with workshops built on real incidents rather than textbook cases.">J’interviens aujourd’hui en expertise et en formation sur Oracle 19c et WebLogic, avec des ateliers nourris d’incidents réels plutôt que de cas d’école.</p>
+<ul class="tags"><li>Oracle 19c · RAC · ASM · Data Guard</li><li>PostgreSQL</li><li>SQL Server</li><li>MySQL / MariaDB</li><li>MongoDB</li><li>HA / DR</li><li>Performance tuning</li><li data-en="Critical migrations">Migrations critiques</li><li>WebLogic · OBIEE · ODI · APEX</li></ul>
+<a class="btn" href="#formations" data-en="View the courses">Voir les formations</a>
+<a class="btn g" href="https://www.linkedin.com/in/rouaya-saidoune-73b85aa3" target="_blank" rel="noopener" data-en="LinkedIn profile">Profil LinkedIn</a>
+</div>
+<svg viewBox="0 0 560 420" role="img" data-en-label="Illustration of a senior database administrator’s console connected to six engines: Oracle, PostgreSQL, MySQL, MariaDB, SQL Server and MongoDB" aria-label="Illustration d’une console d’administratrice de bases de données senior reliée à six moteurs : Oracle, PostgreSQL, MySQL, MariaDB, SQL Server et MongoDB">
+<defs>
+<linearGradient id="sv" x1="0" x2="1"><stop offset="0" stop-color="#e9f3f3"/><stop offset="1" stop-color="#b9d6d8"/></linearGradient>
+<linearGradient id="dk" x1="0" x2="1"><stop offset="0" stop-color="#1f7b82"/><stop offset="1" stop-color="#0e4d52"/></linearGradient>
+<linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#f6a56a"/><stop offset="1" stop-color="#d9622a"/></linearGradient>
+</defs>
+<ellipse cx="280" cy="392" rx="250" ry="18" fill="#08383c"/>
+<text x="280" y="40" fill="#ffffff" font-size="15" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" data-en="Multi-DBMS administration">Administration multi-SGBD</text>
+<path d="M30 52 H530" stroke="#6fa6aa" stroke-width="1.5"/>
+<!-- liens -->
+<g fill="none" stroke="#9cc7ca" stroke-width="2" stroke-dasharray="6 5">
+<path d="M128 105 L180 150 M128 215 L180 190 M128 325 L180 235 M432 105 L380 150 M432 215 L380 190 M432 325 L380 235"/>
+</g>
+<!-- console -->
+<rect x="180" y="110" width="200" height="150" rx="10" fill="url(#dk)" stroke="#ffffff" stroke-opacity=".5"/>
+<rect x="192" y="122" width="176" height="104" rx="4" fill="#08383c"/>
+<text x="202" y="140" fill="#9cc7ca" font-size="11" font-family="Inter,sans-serif" data-en="Monitoring">Supervision</text>
+<path d="M202 150 H358 M202 172 H358 M202 194 H358" stroke="#1a5257" stroke-width="1"/>
+<polyline points="202,190 222,182 240,186 258,168 276,174 294,156 312,162 330,150 348,154 358,146" fill="none" stroke="#9fe3c4" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="202,198 222,196 240,192 258,194 276,188 294,190 312,184 330,186 348,180 358,182" fill="none" stroke="#f6a56a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="206" cy="212" r="4" fill="#9fe3c4"/><circle cx="219" cy="212" r="4" fill="#9fe3c4"/><circle cx="232" cy="212" r="4" fill="#9fe3c4"/><circle cx="245" cy="212" r="4" fill="#f6a56a"/><circle cx="258" cy="212" r="4" fill="#9fe3c4"/><circle cx="271" cy="212" r="4" fill="#9fe3c4"/>
+<text x="358" y="216" fill="#cfe4e5" font-size="11" text-anchor="end" font-family="Inter,sans-serif" data-en="6 / 6 online">6 / 6 en ligne</text>
+<text x="280" y="248" fill="#ffffff" font-size="16" text-anchor="middle" font-family="Libre Caslon Text,serif">Senior DBA</text>
+<rect x="265" y="260" width="30" height="22" fill="#2c6e74"/>
+<rect x="230" y="282" width="100" height="8" rx="4" fill="#2c6e74"/>
+<text x="280" y="320" fill="#d3e6e7" font-size="13" text-anchor="middle" font-family="Inter,sans-serif" data-en="tuning · backups · HA / DR">tuning · sauvegardes · HA / DR</text>
+<text x="280" y="340" fill="#9cc7ca" font-size="12" text-anchor="middle" font-family="Inter,sans-serif" data-en="migrations · security">migrations · sécurité</text>
+<!-- moteurs -->
+<g font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+<rect x="32" y="80" width="96" height="50" fill="url(#st)"/><ellipse cx="80" cy="130" rx="48" ry="11" fill="#c4541f"/><ellipse cx="80" cy="80" rx="48" ry="11" fill="#ffc796"/><text x="80" y="115" fill="#7a2e0c">Oracle</text>
+<rect x="32" y="190" width="96" height="50" fill="url(#sv)"/><ellipse cx="80" cy="240" rx="48" ry="11" fill="#9cc7ca"/><ellipse cx="80" cy="190" rx="48" ry="11" fill="#ffffff"/><text x="80" y="225" fill="#0b4a4f">PostgreSQL</text>
+<rect x="32" y="300" width="96" height="50" fill="url(#sv)"/><ellipse cx="80" cy="350" rx="48" ry="11" fill="#9cc7ca"/><ellipse cx="80" cy="300" rx="48" ry="11" fill="#ffffff"/><text x="80" y="335" fill="#0b4a4f">MySQL</text>
+<rect x="432" y="80" width="96" height="50" fill="url(#sv)"/><ellipse cx="480" cy="130" rx="48" ry="11" fill="#9cc7ca"/><ellipse cx="480" cy="80" rx="48" ry="11" fill="#ffffff"/><text x="480" y="115" fill="#0b4a4f">SQL Server</text>
+<rect x="432" y="190" width="96" height="50" fill="url(#sv)"/><ellipse cx="480" cy="240" rx="48" ry="11" fill="#9cc7ca"/><ellipse cx="480" cy="190" rx="48" ry="11" fill="#ffffff"/><text x="480" y="225" fill="#0b4a4f">MariaDB</text>
+<rect x="432" y="300" width="96" height="50" fill="url(#dk)"/><ellipse cx="480" cy="350" rx="48" ry="11" fill="#0e4d52"/><ellipse cx="480" cy="300" rx="48" ry="11" fill="#4fb3ba"/><text x="480" y="335" fill="#e9f3f3">MongoDB</text>
+</g>
+</svg>
+</div></header>
+
+<section class="figs" data-en-label="Key figures" aria-label="Chiffres clés">
+<div><b>Senior DBA</b><strong data-en="6 years">6 ans</strong><span data-en="In banking production, Natixis Algérie">En production bancaire, Natixis Algérie</span></div>
+<div><b data-en="Consultant">Consultante</b><strong data-en="2 years">2 ans</strong><span data-en="In database expertise">En expertise bases de données</span></div>
+<div><b data-en="Trainer">Formatrice</b><strong data-en="Since 2025">Depuis 2025</strong><span data-en="8 Oracle courses in the catalogue">8 formations Oracle au catalogue</span></div>
+<div><b data-en="Multi-DBMS">Multi-SGBD</b><strong data-en="6 engines">6 moteurs</strong><span>Oracle, PostgreSQL, MySQL, MariaDB, SQL Server, MongoDB</span></div>
+<div><b data-en="Trilingual">Trilingue</b><strong data-en="3 languages">3 langues</strong><span data-en="Arabic, French, English">Arabe, français, anglais</span></div>
+</section>
+
+<section class="band" id="formations"><div class="in">
+<h2 data-en="Courses I teach">Les formations que j’anime</h2>
+<p class="lead" data-en="Advanced technical workshops, built on the official Oracle curricula and enriched with real production cases. Expand a course to see its syllabus.">Des ateliers techniques avancés, construits sur les cursus officiels Oracle et enrichis de cas vécus en production. Dépliez une formation pour voir son programme.</p>
+<div class="cat" id="cat"></div>
+<p class="note" data-en="Typical durations, adjusted to level and format. Full course sheet on request.">Durées typiques, à ajuster selon le niveau et le format. Fiche technique complète sur demande.</p>
+</div></section>
+
+<section class="band how"><div class="in">
+<h2 data-en="Teaching geared to production">Une pédagogie tournée vers la production</h2>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="expertise"><div class="in two">
+<div>
+<h2>Expertise</h2>
+<p class="lead" data-en="What I teach, I practise every day.">Ce que j’enseigne, je le pratique au quotidien.</p>
+<div class="skills" id="skills"></div>
+</div>
+<div>
+<h2 data-en="Key projects">Projets marquants</h2>
+<p class="lead" data-en="At Natixis Algérie, on the banking system.">Chez Natixis Algérie, sur le système bancaire.</p>
+<ul class="proj" id="proj"></ul>
+</div>
+</div></section>
+
+<section class="band how" id="parcours"><div class="in">
+<h2 data-en="Experience">Parcours</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band" id="certifications"><div class="in">
+<h2 data-en="Certifications and training completed">Certifications et formations suivies</h2>
+<div class="certs" id="certs"></div>
+</div></section>
+
+<footer class="band" id="contact"><div class="in">
+<h2 data-en="Arrange a course">Organiser une formation</h2>
+<p data-en="Available as a freelancer for in-company courses or database expert assignments, on site, hybrid or remote, across Europe, the Middle East and Africa.">Disponible en freelance pour des sessions en entreprise ou des missions d’expertise bases de données, sur site, en hybride ou à distance, en Europe, au Moyen-Orient et en Afrique.</p>
+<div class="langs">
+<div><b data-en="Arabic">Arabe</b><span data-en="native language">langue maternelle</span></div>
+<div><b data-en="French">Français</b><span data-en="full professional proficiency">courant professionnel</span></div>
+<div><b data-en="English">Anglais</b><span data-en="full professional proficiency">courant professionnel</span></div>
+</div>
+<a class="btn" href="https://www.linkedin.com/in/rouaya-saidoune-73b85aa3" target="_blank" rel="noopener" data-en="Contact me on LinkedIn">Me contacter sur LinkedIn</a>
+<a class="btn" href="https://wa.me/213549528008" target="_blank" rel="noopener" data-en="Message me on WhatsApp">M’écrire sur WhatsApp</a>
+<p class="small" data-en="WhatsApp: +213 549 52 80 08 · linkedin.com/in/rouaya-saidoune-73b85aa3 · Algiers, Algeria">WhatsApp : +213 549 52 80 08 · linkedin.com/in/rouaya-saidoune-73b85aa3 · Alger, Algérie</p>
+</div></footer>
+
+<script>
+const courses=[
+{t:"Oracle Database Administration Workshop",k:"Fondamentaux · 19c",
+ g:"Installer, configurer, gérer et maintenir un environnement Oracle opérationnel.",
+ p:["Comprendre l’architecture d’une base Oracle","Gérer le stockage, les utilisateurs, la sécurité et l’audit","Mettre en œuvre la sauvegarde et la récupération de base","Surveiller la base et gérer ses performances"],
+ d:"5 jours en présentiel, variable en ligne",u:"DBA débutants ou en poste, développeurs, ingénieurs support",r:"Bases de Linux ou Windows et des bases relationnelles ; SQL est un atout",c:"Oracle Database Administrator Certified Associate (OCA)",
+ m:[["Introduction","architecture 12c, processus, outils, options de stockage"],["Management des bases 12c","installation, création, instances, paramètres, alert log"],["Oracle Network","services Oracle Net, enregistrement des services, tnsping"],["Sécurité des utilisateurs","privilèges, rôles, profils, authentification"],["Bases pluggables (PDB)",""],["Tablespaces","création, Oracle Managed Files, déplacement, compression, introduction à ASM"],["Données undo et temporaires","mécanisme d’annulation, undo et redo"],["Déplacement des données","introduction à Data Pump"],["Sauvegarde et restauration","types de backups, MTTR Advisor, Flashback, introduction à RMAN"],["Tuning des performances","sessions, événements d’attente, verrous, AWR, SQL tuning"],["Audit",""],["Monitoring et maintenance","vues V$, journaux d’alerte, statistiques"],["Mise à niveau et patching","introduction aux processus"]]},
+{t:"Oracle 19c : Deploy, Patch and Upgrade Workshop",k:"Exploitation",
+ g:"Déployer, patcher et mettre à niveau une base Oracle en limitant les interruptions de service.",
+ p:["Déployer en standalone, RAC et multitenant","Appliquer les correctifs avec OPatch, datapatch et opatchauto","Mettre à niveau la base et Grid Infrastructure","Valider les mises à jour et documenter la maintenance"],
+ d:"3 jours, en présentiel ou en ligne",u:"DBA, ingénieurs systèmes et support, architectes IT",r:"Administration Oracle, SQL et PL/SQL, notions de Grid Infrastructure et ASM",
+ m:[["Introduction","déploiement, patching, upgrade, maintenance proactive"],["Installation et déploiement","Oracle Database, Grid Infrastructure, RAC et multitenant"],["Gestion des patchs","OPatch, datapatch, rolling mode pour RAC"],["Mise à niveau des bases","DBUA, upgrade manuel, compatibilités et prérequis"],["Grid Infrastructure et RAC","opatchauto, upgrade de Grid et ASM, gestion des services"],["Correctifs de sécurité","CPU, PSU, RU"],["Validation post-upgrade","logs, performance, compatibilité applicative, connexions"],["Bonnes pratiques","documentation, planification, reprise en cas d’échec"]]},
+{t:"Oracle 19c : Backup & Recovery Workshop",k:"Exploitation",
+ g:"Mettre en œuvre des stratégies de sauvegarde et de récupération efficaces avec RMAN.",
+ p:["Bâtir une stratégie de sauvegarde adaptée au métier","Sauvegarder et restaurer avec RMAN","Résoudre les scénarios de perte de données","Exploiter Flashback Database"],
+ d:"3 jours, en présentiel ou en ligne",u:"DBA, ingénieurs systèmes, développeurs, responsables sécurité et continuité",r:"Administration Oracle, SQL et PL/SQL, notions d’architecture Oracle",
+ m:[["Introduction","concepts, continuité de service"],["Fichiers critiques","control files, redo logs, archive logs, datafiles"],["Stratégies de sauvegarde","complète, incrémentale, différentielle, politiques"],["Utilisation de RMAN","commandes, configuration, scripts automatisés"],["Sauvegarde et restauration","types de restauration, scénarios courants"],["Scénarios de récupération","perte de datafile, de control file, de redo log"],["Flashback","query, table, database"],["Monitoring et optimisation","vues V$, suivi RMAN, temps de récupération"],["Plan de reprise après sinistre","élaboration du DRP, tests réguliers, procédures"]]},
+{t:"Oracle 19c : Clusterware & ASM Administration",k:"Haute disponibilité · 19c",
+ g:"Installer, configurer, gérer et dépanner des clusters Oracle, standards et flexibles.",
+ p:["Comprendre l’architecture Clusterware et les Flex Clusters","Installer et vérifier Grid Infrastructure","Configurer les groupes de disques ASM","Ajouter et supprimer des nœuds"],
+ d:"5 jours en présentiel, variable en ligne",u:"DBA, professionnels IT et développeurs",r:"Principes d’administration, usage d’Oracle Database 19c, bases de Linux ; SQL est un atout",c:"Oracle Database 19c Administrator Certified Professional",
+ m:[["Introduction à Grid Infrastructure","concepts Clusterware et ASM, composants"],["Installation et configuration","prérequis système et réseau, découverte des disques ASM"],["Gestion du Clusterware","ressources, crsctl, srvctl, olsnodes, diagnostics"],["Administration ASM","diskgroups, redondance, équilibrage, fichiers ASM"],["Maintenance et monitoring","ASMCA, ASMCMD, vues V$ASM, alertes et logs"],["Tolérance aux pannes","pannes disque et nœud, rebalancing, intégration RAC"],["Sécurité et bonnes pratiques","isolation des ressources, résilience"],["Sauvegarde et restauration","RMAN avec ASM, récupération après incident"]]},
+{t:"Oracle 19c : RAC Administration",k:"Haute disponibilité",
+ g:"Installer, configurer et administrer des bases sous Oracle Real Application Clusters.",
+ p:["Installer Grid Infrastructure sur plusieurs nœuds","Créer et gérer des bases RAC et leurs services","Gérer le load balancing et le failover","Maintenir et patcher en rolling upgrade"],
+ d:"5 jours en présentiel, variable en ligne",u:"DBA, concepteurs de bases, professionnels IT et développeurs",r:"Notions de système et de réseau, principes d’administration, bases de Linux ; SQL est un atout",
+ m:[["Installation de Grid Infrastructure","ASM, configuration du Clusterware"],["Installation du RAC",""],["Création d’une base","options de stockage, gestion des instances"],["Administration des bases RAC","instances en cluster, undo, crash recovery"],["Administration du Clusterware","voting disk, OCR et OLR, redémarrage automatique, logs"],["Tuning des bases RAC","CPU et temps de réponse, scale-up et speed-up, vues globales"],["Nœuds et instances","ajout, suppression, duplication du Clusterware"],["Haute disponibilité","RAC et Data Guard, mirroring, load balancing, failover"],["Sauvegarde en RAC","stratégie, RMAN"]]},
+{t:"Oracle Data Guard 19c",k:"Haute disponibilité · 19c",
+ g:"Concevoir, implémenter, administrer et superviser une architecture Data Guard.",
+ p:["Mettre en place des standby physiques, logiques et snapshot","Exploiter Active Data Guard et Far Sync","Piloter switchover, failover et FSFO avec le Broker","Superviser et optimiser la réplication redo"],
+ d:"5 jours, de 3 à 10 jours en entreprise selon le niveau",u:"DBA production, ingénieurs systèmes, architectes, consultants HA/DR",r:"Oracle 12c/19c, SQL, Linux/Unix, notions de sauvegarde (RMAN recommandé)",
+ m:[["Introduction à Data Guard","HA et DR, primary et standby, cas d’usage"],["Architecture","processus, redo transport, apply services"],["Oracle Net avec Data Guard","listener, tnsnames, diagnostic réseau"],["Création d’une standby physique","SQL et RMAN duplicate"],["Changements de structure","datafiles, redo logs, tablespaces"],["Active Data Guard","Real-Time Query, reporting sur standby"],["Far Sync et Real-Time Cascading","scénarios multi-sites"],["Snapshot Standby","tests applicatifs, retour en standby physique"],["Logical Standby","SQL Apply, limites, maintenance"],["Data Guard Broker","DMON, DGMGRL"],["Configuration du Broker","création, activation, propriétés"],["Supervision du Broker","SHOW, VALIDATE DATABASE, logs"],["Modes de protection","performance, disponibilité, protection maximales"],["Optimisation et tuning","lag, redo apply parallèle, réseau"],["Transitions de rôle","switchover, failover, reinstate"],["Flashback Database","resynchronisation après failover"],["Fast-Start Failover","observer, conditions, tests de bascule"],["Sauvegarde et récupération","RMAN sur primary et standby"],["Connectivité client","FAN, TAF, Application Continuity"],["Patching et upgrade","rolling patching, DBMS_ROLLING"]]},
+{t:"Oracle APEX 24",k:"Développement",
+ g:"Développer des applications web robustes avec Oracle APEX et PL/SQL.",
+ p:["Créer et administrer des applications APEX","Construire formulaires et rapports interactifs","Écrire, tester et déboguer du PL/SQL","Déployer et optimiser jusqu’à la mise en production"],
+ d:"5 jours en présentiel, variable en ligne",u:"Développeurs PL/SQL et web, DBA évoluant vers le développement, consultants Oracle",r:"SQL et PL/SQL, bases relationnelles ; HTML, CSS et JavaScript recommandés",c:"Oracle APEX Cloud Developer Certified Professional",
+ m:[["Introduction à APEX","low-code, architecture, accès"],["Atelier de travail","workspace, composants, APEX Builder"],["Création d’applications","à partir d’une table, assistant, thèmes"],["Pages et régions","form, report, chart, régions dynamiques"],["Rapports","Interactive Reports, Interactive Grids, filtres et calculs"],["Formulaires","validation, traitements, gestion des erreurs"],["Navigation et UX","menus, redirections, responsive design"],["Logique applicative","session, processus PL/SQL, Dynamic Actions"],["Sécurité","authentification, autorisations, protection des pages"],["Intégration et REST","API REST, ORDS"],["Déploiement et maintenance","export et import, versions, debug"]]},
+{t:"WebLogic Performance Tuning Workshop",k:"Middleware · 14c",
+ g:"Surveiller et optimiser les performances des applications déployées sur Oracle WebLogic Server.",
+ p:["Appliquer une méthodologie de tuning","Exécuter des tests de charge avec The Grinder","Régler le système, la JVM et WebLogic Server","Identifier les goulets d’étranglement"],
+ d:"3 jours, en présentiel ou en ligne",u:"Administrateurs WebLogic, ingénieurs système, architectes d’applications, développeurs Java",r:"Bases de WebLogic Server, expérience des serveurs d’applications, notions de performance Java",
+ m:[["Introduction au tuning","concepts, méthodologie type"],["Tests de charge","The Grinder, configuration et exécution"],["Surveillance et analyse","jps, jcmd, Java VisualVM, Mission Control, Flight Recorder"],["Ressources système et JVM","optimisation du système d’exploitation, paramètres JVM"],["Réglage de WebLogic Server","threads, connexions, paramètres critiques"],["Analyse des données de performance","collecte, interprétation, goulets d’étranglement"],["Comparaison avant et après réglage","système, JVM et WebLogic Server"],["Exercices et études de cas","ateliers de réglage, scénarios de dépannage"]]}
+];
+</script>
+<script>
+const EN={
+ui:{d:"Duration",u:"Audience",r:"Prerequisites",c:"Prepares for",m:n=>`${n}-module syllabus`},
+steps:[
+ ["Theory sessions","A solid foundation, aligned with the official Oracle curricula."],
+ ["Live demonstrations","Every concept is shown before participants try it themselves."],
+ ["Hands-on labs","Exercises on Oracle environments, with case studies close to production."],
+ ["Continuous assessment","Quizzes and practical exercises after each module, backed by lab work."]
+],
+skills:[
+ ["Databases",["Oracle 19c","RAC & ASM","Data Guard","Audit Vault","PostgreSQL","SQL Server","MySQL","NoSQL"]],
+ ["High availability & recovery",["HA / DR","Windows Server Failover Cluster","Online migrations","Upgrades and patching"]],
+ ["Fusion Middleware & BI",["WebLogic","OBIEE 12c","ODI","APEX"]],
+ ["Operations",["Performance tuning","Automation","Linux / Red Hat","Security and audit (ISO 27001)"]]
+],
+proj:[
+ "Repatriation of the Core Banking database and system",
+ "Migration of the mobile application databases: from 9 to 27 databases, from MySQL to PostgreSQL",
+ "Migration of the OBIEE 12c reporting platform from Windows to Linux, with high availability and disaster recovery",
+ "Deployment of Oracle Audit Vault to monitor access to Core Banking",
+ "Implementation of a Windows Server Failover Cluster (WSFC)",
+ "Character set conversion of an Oracle database from WE8MSWIN1252 to AL32UTF8"
+],
+jobs:[
+ {now:1,t:"Oracle Database & Middleware Technical Trainer",o:"Freelance · Algiers",d:"Jul. 2025 – present",x:"Advanced Oracle 19c and WebLogic 12c workshops, with full design of course materials and labs."},
+ {now:1,t:"Database Consultant",o:"Expert assignments",d:"2024 – present",x:"Database consulting and expertise, on Oracle and in multi-DBMS environments."},
+ {now:1,t:"Senior Data Engineer",o:"Natixis Algérie",d:"Nov. 2020 – present (Data Engineer, then Senior from 2022)",x:"Administration of relational and NoSQL databases, security, backups, patching and upgrades, BI and middleware environments, production incident management."},
+ {t:"IT Consultant, Audit and Advisory",o:"KPMG Algérie",d:"Sept. 2019 – Oct. 2020",x:"IT general controls audits, SOC 2 Type 2 audit, IT risk mapping, security policies based on COBIT and ISO 27001/27002."},
+ {t:"Research Intern",o:"École nationale supérieure d’informatique (ESI)",d:"Sept. 2018 – June 2019",x:"Final-year project: Open Data and the semantic web to feed a BI data warehouse."}
+],
+certs:[
+ ["ISO 27001 Lead Implementer","PECB · 2020"],
+ ["Oracle Performance Tuning","Oracle · 2022"],
+ ["Microsoft SQL Server Administration","2022"],
+ ["Red Hat System Administration","Red Hat · 2023"],
+ ["Oracle ASM","Oracle · 2021"],
+ ["Oracle Backup and Recovery","Oracle · 2021"],
+ ["Oracle Administration Workshop 12c","Oracle · 2020"],
+ ["Project Management Professional (PMP)","Training course"],
+ ["State Engineer’s degree in Computer Science, Master’s in Information Systems","ESI Algiers · 2014 – 2019"]
+],
+courses:[
+{t:"Oracle Database Administration Workshop",k:"Fundamentals · 19c",
+ g:"Install, configure, manage and maintain an operational Oracle environment.",
+ p:["Understand the architecture of an Oracle database","Manage storage, users, security and auditing","Implement basic backup and recovery","Monitor the database and manage its performance"],
+ d:"5 days on site, variable online",u:"New or practising DBAs, developers, support engineers",r:"Basics of Linux or Windows and of relational databases; SQL is a plus",c:"Oracle Database Administrator Certified Associate (OCA)",
+ m:[["Introduction","12c architecture, processes, tools, storage options"],["Managing 12c databases","installation, creation, instances, parameters, alert log"],["Oracle Network","Oracle Net services, service registration, tnsping"],["User security","privileges, roles, profiles, authentication"],["Pluggable databases (PDB)",""],["Tablespaces","creation, Oracle Managed Files, relocation, compression, introduction to ASM"],["Undo and temporary data","undo mechanism, undo and redo"],["Moving data","introduction to Data Pump"],["Backup and restore","backup types, MTTR Advisor, Flashback, introduction to RMAN"],["Performance tuning","sessions, wait events, locks, AWR, SQL tuning"],["Auditing",""],["Monitoring and maintenance","V$ views, alert logs, statistics"],["Upgrading and patching","introduction to the processes"]]},
+{t:"Oracle 19c: Deploy, Patch and Upgrade Workshop",k:"Operations",
+ g:"Deploy, patch and upgrade an Oracle database while limiting service interruptions.",
+ p:["Deploy standalone, RAC and multitenant databases","Apply patches with OPatch, datapatch and opatchauto","Upgrade the database and Grid Infrastructure","Validate updates and document maintenance"],
+ d:"3 days, on site or online",u:"DBAs, system and support engineers, IT architects",r:"Oracle administration, SQL and PL/SQL, some knowledge of Grid Infrastructure and ASM",
+ m:[["Introduction","deployment, patching, upgrades, proactive maintenance"],["Installation and deployment","Oracle Database, Grid Infrastructure, RAC and multitenant"],["Patch management","OPatch, datapatch, rolling mode for RAC"],["Database upgrades","DBUA, manual upgrade, compatibility and prerequisites"],["Grid Infrastructure and RAC","opatchauto, Grid and ASM upgrades, service management"],["Security patches","CPU, PSU, RU"],["Post-upgrade validation","logs, performance, application compatibility, connections"],["Best practices","documentation, planning, fallback after a failure"]]},
+{t:"Oracle 19c: Backup & Recovery Workshop",k:"Operations",
+ g:"Implement effective backup and recovery strategies with RMAN.",
+ p:["Build a backup strategy that fits the business","Back up and restore with RMAN","Resolve data loss scenarios","Make use of Flashback Database"],
+ d:"3 days, on site or online",u:"DBAs, system engineers, developers, security and continuity managers",r:"Oracle administration, SQL and PL/SQL, some knowledge of Oracle architecture",
+ m:[["Introduction","concepts, service continuity"],["Critical files","control files, redo logs, archive logs, datafiles"],["Backup strategies","full, incremental, differential, policies"],["Using RMAN","commands, configuration, automated scripts"],["Backup and restore","restore types, common scenarios"],["Recovery scenarios","loss of a datafile, a control file or a redo log"],["Flashback","query, table, database"],["Monitoring and optimisation","V$ views, RMAN monitoring, recovery time"],["Disaster recovery plan","building the DRP, regular testing, procedures"]]},
+{t:"Oracle 19c: Clusterware & ASM Administration",k:"High availability · 19c",
+ g:"Install, configure, manage and troubleshoot Oracle clusters, both standard and flex.",
+ p:["Understand the Clusterware architecture and Flex Clusters","Install and verify Grid Infrastructure","Configure ASM disk groups","Add and remove nodes"],
+ d:"5 days on site, variable online",u:"DBAs, IT professionals and developers",r:"Administration principles, use of Oracle Database 19c, Linux basics; SQL is a plus",c:"Oracle Database 19c Administrator Certified Professional",
+ m:[["Introduction to Grid Infrastructure","Clusterware and ASM concepts, components"],["Installation and configuration","system and network prerequisites, ASM disk discovery"],["Managing Clusterware","resources, crsctl, srvctl, olsnodes, diagnostics"],["ASM administration","disk groups, redundancy, balancing, ASM files"],["Maintenance and monitoring","ASMCA, ASMCMD, V$ASM views, alerts and logs"],["Fault tolerance","disk and node failures, rebalancing, RAC integration"],["Security and best practices","resource isolation, resilience"],["Backup and restore","RMAN with ASM, recovery after an incident"]]},
+{t:"Oracle 19c: RAC Administration",k:"High availability",
+ g:"Install, configure and administer databases on Oracle Real Application Clusters.",
+ p:["Install Grid Infrastructure on several nodes","Create and manage RAC databases and their services","Manage load balancing and failover","Maintain and patch with rolling upgrades"],
+ d:"5 days on site, variable online",u:"DBAs, database designers, IT professionals and developers",r:"Some system and network knowledge, administration principles, Linux basics; SQL is a plus",
+ m:[["Installing Grid Infrastructure","ASM, Clusterware configuration"],["Installing RAC",""],["Creating a database","storage options, instance management"],["Administering RAC databases","clustered instances, undo, crash recovery"],["Administering Clusterware","voting disk, OCR and OLR, automatic restart, logs"],["Tuning RAC databases","CPU and response time, scale-up and speed-up, global views"],["Nodes and instances","adding, removing, cloning Clusterware"],["High availability","RAC and Data Guard, mirroring, load balancing, failover"],["Backup in RAC","strategy, RMAN"]]},
+{t:"Oracle Data Guard 19c",k:"High availability · 19c",
+ g:"Design, implement, administer and monitor a Data Guard architecture.",
+ p:["Set up physical, logical and snapshot standbys","Make use of Active Data Guard and Far Sync","Drive switchover, failover and FSFO with the Broker","Monitor and optimise redo replication"],
+ d:"5 days, or 3 to 10 days in-company depending on level",u:"Production DBAs, system engineers, architects, HA/DR consultants",r:"Oracle 12c/19c, SQL, Linux/Unix, some backup knowledge (RMAN recommended)",
+ m:[["Introduction to Data Guard","HA and DR, primary and standby, use cases"],["Architecture","processes, redo transport, apply services"],["Oracle Net with Data Guard","listener, tnsnames, network diagnostics"],["Creating a physical standby","SQL and RMAN duplicate"],["Structural changes","datafiles, redo logs, tablespaces"],["Active Data Guard","Real-Time Query, reporting on the standby"],["Far Sync and Real-Time Cascading","multi-site scenarios"],["Snapshot Standby","application testing, return to physical standby"],["Logical Standby","SQL Apply, limitations, maintenance"],["Data Guard Broker","DMON, DGMGRL"],["Broker configuration","creation, enabling, properties"],["Broker monitoring","SHOW, VALIDATE DATABASE, logs"],["Protection modes","maximum performance, availability, protection"],["Optimisation and tuning","lag, parallel redo apply, network"],["Role transitions","switchover, failover, reinstate"],["Flashback Database","resynchronisation after a failover"],["Fast-Start Failover","observer, conditions, failover testing"],["Backup and recovery","RMAN on primary and standby"],["Client connectivity","FAN, TAF, Application Continuity"],["Patching and upgrades","rolling patching, DBMS_ROLLING"]]},
+{t:"Oracle APEX 24",k:"Development",
+ g:"Develop robust web applications with Oracle APEX and PL/SQL.",
+ p:["Create and administer APEX applications","Build interactive forms and reports","Write, test and debug PL/SQL","Deploy and optimise through to production"],
+ d:"5 days on site, variable online",u:"PL/SQL and web developers, DBAs moving into development, Oracle consultants",r:"SQL and PL/SQL, relational databases; HTML, CSS and JavaScript recommended",c:"Oracle APEX Cloud Developer Certified Professional",
+ m:[["Introduction to APEX","low-code, architecture, access"],["Workspace","workspace, components, APEX Builder"],["Creating applications","from a table, wizard, themes"],["Pages and regions","form, report, chart, dynamic regions"],["Reports","Interactive Reports, Interactive Grids, filters and calculations"],["Forms","validation, processing, error handling"],["Navigation and UX","menus, redirects, responsive design"],["Application logic","session, PL/SQL processes, Dynamic Actions"],["Security","authentication, authorisation, page protection"],["Integration and REST","REST APIs, ORDS"],["Deployment and maintenance","export and import, versions, debugging"]]},
+{t:"WebLogic Performance Tuning Workshop",k:"Middleware · 14c",
+ g:"Monitor and optimise the performance of applications deployed on Oracle WebLogic Server.",
+ p:["Apply a tuning methodology","Run load tests with The Grinder","Tune the system, the JVM and WebLogic Server","Identify bottlenecks"],
+ d:"3 days, on site or online",u:"WebLogic administrators, system engineers, application architects, Java developers",r:"WebLogic Server basics, experience with application servers, some knowledge of Java performance",
+ m:[["Introduction to tuning","concepts, typical methodology"],["Load testing","The Grinder, configuration and execution"],["Monitoring and analysis","jps, jcmd, Java VisualVM, Mission Control, Flight Recorder"],["System and JVM resources","operating system optimisation, JVM parameters"],["Tuning WebLogic Server","threads, connections, critical parameters"],["Analysing performance data","collection, interpretation, bottlenecks"],["Before and after comparison","system, JVM and WebLogic Server"],["Exercises and case studies","tuning workshops, troubleshooting scenarios"]]}
+]
+};
+</script>
+<script>
+{
+const steps=[
+ ["Présentations théoriques","Une base solide, alignée sur les cursus officiels Oracle."],
+ ["Démonstrations pratiques","Chaque notion est montrée avant d’être manipulée."],
+ ["Travaux pratiques","Exercices sur des environnements Oracle, avec des études de cas proches de la production."],
+ ["Évaluation continue","QCM et exercices pratiques après chaque module, complétés par des laboratoires."]
+];
+const skills=[
+ ["Bases de données",["Oracle 19c","RAC & ASM","Data Guard","Audit Vault","PostgreSQL","SQL Server","MySQL","NoSQL"]],
+ ["Haute disponibilité & reprise",["HA / DR","Windows Server Failover Cluster","Migrations à chaud","Montées de version et patchs"]],
+ ["Fusion Middleware & BI",["WebLogic","OBIEE 12c","ODI","APEX"]],
+ ["Exploitation",["Performance tuning","Automatisation","Linux / Red Hat","Sécurité et audit (ISO 27001)"]]
+];
+const proj=[
+ "Rapatriement de la base et du système Core Banking",
+ "Migration des bases de l’application mobile : de 9 à 27 bases, de MySQL vers PostgreSQL",
+ "Migration de la plateforme de reporting OBIEE 12c de Windows vers Linux, avec haute disponibilité et PRA",
+ "Déploiement d’Oracle Audit Vault pour le contrôle des accès au Core Banking",
+ "Mise en place d’un cluster de basculement Windows (WSFC)",
+ "Conversion du jeu de caractères d’une base Oracle de WE8MSWIN1252 vers AL32UTF8"
+];
+const jobs=[
+ {now:1,t:"Formatrice technique Oracle Database & Middleware",o:"Freelance · Alger",d:"juil. 2025 – aujourd’hui",x:"Ateliers avancés Oracle 19c et WebLogic 12c, conception complète des supports et des labs."},
+ {now:1,t:"Consultante en bases de données",o:"Missions d’expertise",d:"2024 – aujourd’hui",x:"Conseil et expertise en bases de données, sur Oracle et en environnement multi-SGBD."},
+ {now:1,t:"Senior Data Engineer",o:"Natixis Algérie",d:"nov. 2020 – aujourd’hui (Data Engineer, puis Senior à partir de 2022)",x:"Administration des bases relationnelles et NoSQL, sécurité, sauvegardes, patchs et montées de version, environnements BI et middleware, gestion des incidents de production."},
+ {t:"Consultante IT, audit et conseil",o:"KPMG Algérie",d:"sept. 2019 – oct. 2020",x:"Audit des contrôles généraux informatiques, audit SOC 2 type 2, cartographie des risques SI, politiques de sécurité selon COBIT et ISO 27001/27002."},
+ {t:"Stagiaire de recherche",o:"École nationale supérieure d’informatique (ESI)",d:"sept. 2018 – juin 2019",x:"Projet de fin d’études : Open Data et web sémantique pour alimenter un entrepôt de données BI."}
+];
+const certs=[
+ ["ISO 27001 Lead Implementer","PECB · 2020"],
+ ["Oracle Performance Tuning","Oracle · 2022"],
+ ["Microsoft SQL Server Administration","2022"],
+ ["Red Hat System Administration","Red Hat · 2023"],
+ ["Oracle ASM","Oracle · 2021"],
+ ["Oracle Backup and Recovery","Oracle · 2021"],
+ ["Oracle Administration Workshop 12c","Oracle · 2020"],
+ ["Project Management Professional (PMP)","Formation"],
+ ["Ingénieure d’État en informatique, Master systèmes d’information","ESI Alger · 2014 – 2019"]
+];
+const $=id=>document.getElementById(id);
+const row=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:"";
+const FR={courses,steps,skills,proj,jobs,certs,ui:{d:"Durée",u:"Public",r:"Prérequis",c:"Prépare à",m:n=>`Programme en ${n} modules`}};
+const fr=new Map();
+const show=lang=>{
+const en=lang==="en";
+const {courses,steps,skills,proj,jobs,certs,ui}=en?EN:FR;
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-en]").forEach(e=>{if(!fr.has(e))fr.set(e,e.innerHTML);e.innerHTML=en?e.dataset.en:fr.get(e)});
+document.querySelectorAll("[data-en-label]").forEach(e=>{if(!fr.has(e))fr.set(e,e.getAttribute("aria-label"));e.setAttribute("aria-label",en?e.dataset.enLabel:fr.get(e))});
+document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+$("cat").innerHTML=courses.map(c=>`<article class="course"><span class="k">${c.k}</span><h3>${c.t}</h3><p class="g">${c.g}</p><ul>${c.p.map(x=>`<li>${x}</li>`).join("")}</ul>${c.m?`<dl>${row(ui.d,c.d)}${row(ui.u,c.u)}${row(ui.r,c.r)}${row(ui.c,c.c)}</dl><details><summary>${ui.m(c.m.length)}</summary><ol>${c.m.map(m=>`<li>${m[0]}${m[1]?`<span>${m[1]}</span>`:""}</li>`).join("")}</ol></details>`:""}</article>`).join("");
+$("steps").innerHTML=steps.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("skills").innerHTML=skills.map(s=>`<div class="skill"><h3>${s[0]}</h3><div class="chips">${s[1].map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+$("proj").innerHTML=proj.map(p=>`<li>${p}</li>`).join("");
+$("tl").innerHTML=jobs.map(j=>`<div class="job${j.now?" now":""}"><h3>${j.t}</h3><div class="d">${j.o} · ${j.d}</div><p>${j.x}</p></div>`).join("");
+$("certs").innerHTML=certs.map(c=>`<div class="cert"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+};
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{show(b.dataset.lang);try{localStorage.setItem("portfolio-lang",b.dataset.lang)}catch{}}));
+let saved;try{saved=localStorage.getItem("portfolio-lang")}catch{}
+show(saved==="en"?"en":"fr");
+}
+</script>
+</body>
+</html>
